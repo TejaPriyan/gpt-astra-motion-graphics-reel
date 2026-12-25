@@ -1,0 +1,7 @@
+# GPT Astra — Interactive Browser Motion Graphics Reel
+
+> Real-time 60fps Canvas 2D kinetic typography & procedural Web Audio motion graphics showreel built with React 19, TypeScript, Tailwind CSS v4, and Vite.
+
+- Live App: https://tejapriyan-gpt-astra-reel.vercel.app/
+- Repository: https://github.com/TejaPriyan/gpt-astra-motion-graphics-reel
+- Author: Teja Priyan (https://github.com/TejaPriyan)
